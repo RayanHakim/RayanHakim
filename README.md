@@ -8,7 +8,10 @@
 
 ### 🎓 About Me
 
-Informatics Engineering graduate specializing in Fullstack Development and Natural Language Processing (NLP), with experience in building web and mobile applications. Skilled in developing scalable systems using modern frameworks and applying machine learning techniques for data analysis and classification tasks.
+Informatics Engineering graduate specializing in Fullstack Development, Natural Language Processing (NLP), and Microsoft Power 
+Platform. Experienced in building web and mobile applications, developing scalable systems, applying machine learning for data analysis 
+and classification, and using Power Apps, Power BI, Microsoft Lists, and SharePoint to automate business processes and streamline 
+workflows
 
 ---
 
