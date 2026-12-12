@@ -29,21 +29,17 @@ Informatics Engineering graduate specializing in Fullstack Development and Natur
 
 <div align="center">
 
-  <h3>Programming Languages</h3>
+### Programming Languages
 
-  <img src="https://skillicons.dev/icons?i=html,css,js,python,cpp,php" />
+<img src="https://skillicons.dev/icons?i=html,css,js,python,cpp,php" />
 
-  <br/>
+### Frameworks & Libraries
 
-  <h3>Frameworks & Libraries</h3>
+<img src="https://skillicons.dev/icons?i=nextjs,react,laravel,flutter,tailwind,bootstrap" />
 
-  <img src="https://skillicons.dev/icons?i=nextjs,react,laravel,flutter,tailwind,bootstrap" />
+### Database & Development Tools
 
-  <br/>
-
-  <h3>Database & Tools</h3>
-
-  <img src="https://skillicons.dev/icons?i=mysql,supabase,git,github,vscode" />
+<img src="https://skillicons.dev/icons?i=mysql,supabase,git,github,vscode" />
 
 </div>
 
@@ -55,19 +51,27 @@ Informatics Engineering graduate specializing in Fullstack Development and Natur
 
 <div align="center">
 
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=RayanHakim&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" />
+  <img width="49%"
+    src="https://github-readme-stats.vercel.app/api?username=RayanHakim&show_icons=true&theme=tokyonight&hide_border=true&hide=commits&cache_seconds=86400"
+  />
 
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RayanHakim&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" />
+  <img width="49%"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=RayanHakim&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&cache_seconds=86400"
+  />
 
 </div>
 
 <br/>
 
+---
+
 ## 📈 Contribution Activity
 
 <div align="center">
 
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=RayanHakim&theme=tokyo-night&hide_border=true&area=true" />
+  <img width="95%"
+    src="https://github-readme-activity-graph.vercel.app/graph?username=RayanHakim&theme=tokyo-night&hide_border=true&area=true"
+  />
 
 </div>
 
