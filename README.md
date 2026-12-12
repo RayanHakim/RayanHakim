@@ -1,5 +1,10 @@
-
 # Hello Everyone! 👋 I'm Rayan Luqman Hakim
+
+<div align="center">
+
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Fullstack+Developer;Natural+Language+Processing+(NLP);Web+%26+Mobile+Application+Developer;Microsoft+Power+Platform+Developer;Always+Learning+New+Technologies" alt="Typing SVG" />
+
+</div>
 
 ### 🎓 About Me
 
@@ -41,23 +46,12 @@ Informatics Engineering graduate specializing in Fullstack Development and Natur
 
 <img src="https://skillicons.dev/icons?i=mysql,supabase,git,github,vscode" />
 
-</div>
+### Microsoft Power Platform & Productivity
 
-<br/>
-
----
-
-## 📊 GitHub Statistics
-
-<div align="center">
-
-  <img width="49%"
-    src="https://github-readme-stats.vercel.app/api?username=RayanHakim&show_icons=true&theme=tokyonight&hide_border=true&hide=commits&cache_seconds=86400"
-  />
-
-  <img width="49%"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=RayanHakim&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&cache_seconds=86400"
-  />
+<img src="https://img.shields.io/badge/Power%20Apps-742774?style=for-the-badge&logo=powerapps&logoColor=white" />
+<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
+<img src="https://img.shields.io/badge/Microsoft%20Lists-0078D4?style=for-the-badge&logo=microsoft&logoColor=white" />
+<img src="https://img.shields.io/badge/SharePoint-038387?style=for-the-badge&logo=microsoftsharepoint&logoColor=white" />
 
 </div>
 
@@ -65,17 +59,13 @@ Informatics Engineering graduate specializing in Fullstack Development and Natur
 
 ---
 
-## 📈 Contribution Activity
+## 🐍 Contribution Snake
 
 <div align="center">
 
-  <img width="95%"
-    src="https://github-readme-activity-graph.vercel.app/graph?username=RayanHakim&theme=tokyo-night&hide_border=true&area=true"
-  />
+  <img src="https://raw.githubusercontent.com/RayanHakim/RayanHakim/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" />
 
 </div>
-
-<br/>
 
 ---
 
